@@ -1,0 +1,1 @@
+import{ar as e,or as t}from"./index-Dgx91sSm.js";var n=n=>{let r=e(n,{removeTags:[`img`,`picture`]});return t(r)};export{n as parseHtmlDescription};
