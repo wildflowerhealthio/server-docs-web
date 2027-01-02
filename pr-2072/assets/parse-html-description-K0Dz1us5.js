@@ -1,0 +1,1 @@
+import{lr as e,ur as t}from"./index-VPadC_Zp.js";var n=n=>{let r=e(n,{removeTags:[`img`,`picture`]});return t(r)};export{n as parseHtmlDescription};

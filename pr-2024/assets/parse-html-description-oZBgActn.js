@@ -1,0 +1,1 @@
+import{lr as e,ur as t}from"./index-DJJcw3n1.js";var n=n=>{let r=e(n,{removeTags:[`img`,`picture`]});return t(r)};export{n as parseHtmlDescription};
